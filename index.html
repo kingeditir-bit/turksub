@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TURKSUB | مرجع سریال‌های ترکی</title>
+<meta name="claude:search" content="TURKSUB یک پلتفرم فارسی برای تماشای سریال‌های ترکی است. کاربر می‌تواند سریال‌ها را جست‌وجو کند، جدول پخش هفتگی ببیند و هر قسمت را به زبان اصلی یا با زیرنویس فارسی چسبیده ببیند. طراحی مشکی و قرمز سینمایی، شبیه سایت‌های دانلود سریال ترکی.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--card:#161616;--line:#262626;--red:#e50914;--red2:#b20710;--tx:#f2f2f2;--mu:#9a9a9a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.7}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:rgba(10,10,10,.95);border-bottom:2px solid var(--red);backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;gap:14px;padding:10px 4%;flex-wrap:wrap}
+.logo{font-weight:900;font-size:24px;letter-spacing:1px;direction:ltr;display:flex;align-items:center;gap:6px}
+.logo i{background:var(--red);width:30px;height:30px;border-radius:7px;display:grid;place-items:center;font-style:normal;font-size:16px}
+.logo b{color:var(--red)}
+nav{display:flex;gap:4px;flex-wrap:wrap}nav a{padding:6px 12px;border-radius:8px;color:#ddd;font-size:14px}nav a:hover,nav a.on{background:var(--red);color:#fff}
+.sw{position:relative;flex:1;min-width:180px;max-width:360px;margin-inline-start:auto}
+input,select,textarea,button{font:inherit;color:var(--tx)}
+input,select,textarea{width:100%;background:#1d1d1d;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+input:focus,select:focus{outline:2px solid var(--red)}
+.btn{background:var(--red);border:0;border-radius:10px;padding:8px 18px;cursor:pointer;font-weight:700;display:inline-block}.btn:hover{background:var(--red2)}.btn.g{background:#262626}
+#dd{position:absolute;top:44px;inset-inline:0;background:#151515;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:none}
+#dd a{display:block;padding:8px 12px;border-bottom:1px solid var(--line)}#dd a:hover{background:var(--red)}
+main{padding:18px 4% 40px;max-width:1300px;margin:auto;min-height:70vh}
+h2{border-inline-start:4px solid var(--red);padding-inline-start:10px;margin:28px 0 14px;font-size:20px;display:flex;justify-content:space-between;align-items:center}
+h2 a{font-size:13px;color:var(--red);font-weight:400}
+.hero{border-radius:16px;padding:42px 6%;background:radial-gradient(circle at 20% 20%,#7a0610,transparent 60%),linear-gradient(135deg,#1b0003,#000);border:1px solid #3a0a0e;position:relative;overflow:hidden}
+.hero h1{margin:0 0 8px;font-size:clamp(26px,5vw,44px);font-weight:900}.hero h1 b{color:var(--red)}.hero p{color:#ccc;max-width:560px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{display:block;background:var(--card);border-radius:12px;overflow:hidden;border:1px solid var(--line);transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:var(--red)}
+.po{aspect-ratio:2/3;display:grid;place-items:center;text-align:center;padding:10px;font-weight:900;font-size:18px;position:relative;background-size:cover;background-position:center}
+.po em{position:absolute;top:8px;inset-inline-start:8px;background:var(--red);font-size:11px;font-style:normal;padding:1px 8px;border-radius:6px;font-weight:700}
+.card div.t{padding:8px 10px}.card b{display:block;font-size:14px}.card small{color:var(--mu);direction:ltr;display:block;text-align:right}
+.sched{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}.day h3{margin:0 0 8px;color:var(--red);font-size:16px}
+.day a{display:block;padding:5px 0;border-bottom:1px dashed var(--line);font-size:14px}.day a:hover{color:var(--red)}
+.sp{display:grid;grid-template-columns:200px 1fr;gap:22px}@media(max-width:700px){.sp{grid-template-columns:1fr}.sp .po{max-width:220px;margin:auto}}
+.tag{display:inline-block;background:#222;border-radius:20px;padding:1px 12px;font-size:12px;margin:2px;color:#ddd}
+.eps{display:flex;flex-wrap:wrap;gap:8px}.eps a{background:#1d1d1d;border:1px solid var(--line);border-radius:10px;padding:8px 16px}.eps a:hover,.eps a.on{background:var(--red)}
+.player{background:#000;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.player video{width:100%;aspect-ratio:16/9;display:block;background:#000}
+.ph{aspect-ratio:16/9;display:grid;place-items:center;color:var(--mu);text-align:center;padding:20px}
+.tabs{display:flex;gap:8px;margin:12px 0}.tabs button{flex:1;background:#1d1d1d;border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer;font-weight:700}.tabs button.on{background:var(--red);border-color:var(--red)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0}
+.auth{max-width:380px;margin:30px auto}.auth input{margin:6px 0}
+table{width:100%;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid var(--line);text-align:right;font-size:14px}
+footer{border-top:2px solid var(--red);padding:22px 4%;text-align:center;color:var(--mu);font-size:13px}
+.flt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.flt>*{flex:1;min-width:130px}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home"><i>▶</i>TURK<b>SUB</b></a>
+<nav id="nav"></nav>
+<div class="sw"><input id="q" placeholder="جست‌وجوی سریال…" autocomplete="off"><div id="dd"></div></div>
+</div></header>
+<main id="app"></main>
+<footer><div class="logo" style="justify-content:center;margin-bottom:6px"><i>▶</i>TURK<b>SUB</b></div>TURKSUB — مرجع سریال‌های ترکی با زیرنویس فارسی</footer>
+<script>
+const DAYS=["شنبه","یکشنبه","دوشنبه","سه‌شنبه","چهارشنبه","پنجشنبه","جمعه"];
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){alert("ذخیره‌سازی پر است یا در دسترس نیست")}};
+const mk=(id,fa,tr,g,y,st,day,c1,c2,n)=>({id,fa,tr,genre:g,year:y,status:st,day,c1,c2,poster:"",desc:"توضیحات سریال «"+fa+"» را از پنل مدیریت ویرایش کنید.",eps:Array.from({length:n},(_,i)=>({n:i+1,title:"قسمت "+(i+1),orig:"",sub:""}))});
+let D=[];
+let me=null,Q="",DB=true;
+const api=(p,m,b)=>fetch("/api/"+p,{method:m||"GET",headers:{"content-type":"application/json"},body:b?JSON.stringify(b):undefined});
+const save=async s=>{const r=await api("series/"+s.id,"PUT",s);if(!r.ok)alert("ذخیره نشد: دسترسی مدیر لازم است")};
+const rm=async id=>{const r=await api("series/"+id,"DELETE");if(r.ok)D=D.filter(s=>s.id!=id);else alert("حذف نشد")};
+const okU=x=>/^(https:\/\/|\/_blob\/)/.test(x||"")?x:"";
+async function dl(url,name){try{const d=await claude.use("downloads");if(d&&url.startsWith("/_blob/")){const r=await fetch(url);return await d.save({filename:name,data:await r.blob()})}}catch(e){}window.open(url,"_blank","noopener")}
+function epBind(a,b){const e=S(a).eps.find(x=>x.n==b);let m="sub",t=0;const u=()=>okU(e[m]),tabs=document.querySelectorAll("[data-m]");
+ const play=()=>{if(!u())return $("#pl").innerHTML='<div class="ph">لینک این نسخه هنوز ثبت نشده است.</div>';$("#pl").innerHTML=`<video controls autoplay playsinline src="${esc(u())}"></video>`;const v=$("#pl video");if(t)v.addEventListener("loadedmetadata",()=>v.currentTime=t)};
+ tabs.forEach(x=>x.onclick=()=>{const v=$("#pl video");t=v?v.currentTime:0;m=x.dataset.m;tabs.forEach(y=>y.classList.toggle("on",y==x));if(v)play()});
+ $("#bp").onclick=play;$("#bd").onclick=()=>u()?dl(u(),`${S(a).tr}-E${e.n}-${m}.mp4`):alert("لینک این نسخه هنوز ثبت نشده است")}
+(async()=>{try{const j=await (await api("me")).json();me=j.u?{u:j.u,admin:!!j.admin}:null;D=await (await api("series")).json()}catch(e){}view()})();
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const S=id=>D.find(s=>s.id==id);
+const poster=(s,badge)=>`<div class="po" style="background-image:${s.poster?`url(${s.poster})`:`linear-gradient(160deg,${s.c1||"#e50914"},${s.c2||"#000"})`}">${s.poster?"":esc(s.fa)}${badge?`<em>${badge}</em>`:""}</div>`;
+const card=(s,b)=>`<a class="card" href="#series-${s.id}">${poster(s,b)}<div class="t"><b>${esc(s.fa)}</b><small>${esc(s.tr)}</small></div></a>`;
+const grid=l=>l.length?`<div class="grid">${l.map(s=>card(s,s.status=="on"?"در حال پخش":"پایان‌یافته")).join("")}</div>`:`<p style="color:var(--mu)">${DB&&!D.length?"هنوز سریالی ثبت نشده؛ مدیر از «مدیریت» اضافه کند.":"موردی یافت نشد."}</p>`;
+const latest=()=>D.flatMap(s=>s.eps.map(e=>({s,e}))).sort((a,b)=>(b.e.n+b.s.year/1e4)-(a.e.n+a.s.year/1e4)).slice(0,12);
+function nav(h){$("#nav").innerHTML=[["home","خانه"],["archive","آرشیو"],["schedule","جدول پخش"],...(me?[["profile","پروفایل"],...(me.admin?[["admin","مدیریت"]]:[])]:[["login","ورود / عضویت"]])].map(([k,t])=>`<a href="#${k}" class="${h==k?"on":""}">${t}</a>`).join("")}
+const $=s=>document.querySelector(s);
+function view(){
+ const h=(location.hash||"#home").slice(1),[k,a,b]=h.split("-");nav(k);let o="";
+ if(k=="home"){
+  o=`<div class="hero"><h1>تماشای سریال‌های ترکی با <b>زیرنویس فارسی</b></h1><p>جدیدترین قسمت‌ها را به زبان اصلی یا با زیرنویس فارسی چسبیده به تصویر ببینید.</p><p><a class="btn" href="#archive">آرشیو سریال‌ها</a> <a class="btn g" href="#schedule">جدول پخش</a></p></div>
+  <h2>جدیدترین قسمت‌ها</h2><div class="grid">${latest().map(({s,e})=>`<a class="card" href="#ep-${s.id}-${e.n}">${poster(s,"قسمت "+e.n)}<div class="t"><b>${esc(s.fa)}</b><small>${esc(s.tr)}</small></div></a>`).join("")}</div>
+  <h2>سریال‌های در حال پخش <a href="#archive">همه</a></h2>${grid(D.filter(s=>s.status=="on"))}
+  <h2>سریال‌های محبوب</h2>${grid(D.slice().sort((x,y)=>y.eps.length-x.eps.length).slice(0,6))}
+  <h2>سریال‌های پایان‌یافته</h2>${grid(D.filter(s=>s.status=="end"))}`;
+ }else if(k=="archive"){
+  const gs=[...new Set(D.flatMap(s=>s.genre.split(/[،,]\s*/)))];
+  o=`<h2>آرشیو سریال‌ها</h2><div class="flt"><input id="aq" placeholder="جست‌وجو در آرشیو" value="${esc(Q)}"><select id="ag"><option value="">همه ژانرها</option>${gs.map(g=>`<option>${esc(g)}</option>`).join("")}</select><select id="as"><option value="">همه وضعیت‌ها</option><option value="on">در حال پخش</option><option value="end">پایان‌یافته</option></select></div><div id="ar"></div>`;
+ }else if(k=="schedule"){
+  o=`<h2>جدول پخش هفتگی</h2><div class="sched">${DAYS.map((d,i)=>`<div class="day"><h3>${d}</h3>${D.filter(s=>s.status=="on"&&s.day==i).map(s=>`<a href="#series-${s.id}">${esc(s.fa)}</a>`).join("")||'<span style="color:var(--mu)">—</span>'}</div>`).join("")}</div>`;
+ }else if(k=="series"){
+  const s=S(a);if(!s)return $("#app").innerHTML="<p>سریال پیدا نشد.</p>";
+  o=`<div class="sp">${poster(s)}<div><h1 style="margin:0">${esc(s.fa)}</h1><div style="color:var(--mu);direction:ltr;text-align:right">${esc(s.tr)}</div><p>${s.genre.split(/[،,]\s*/).map(g=>`<span class="tag">${esc(g)}</span>`).join("")}<span class="tag">${esc(s.year)}</span><span class="tag" style="background:var(--red)">${s.status=="on"?"در حال پخش — "+DAYS[s.day]:"پایان‌یافته"}</span></p><p>${esc(s.desc)}</p></div></div><h2>قسمت‌ها</h2><div class="eps">${s.eps.map(e=>`<a href="#ep-${s.id}-${e.n}">قسمت ${e.n}</a>`).join("")||"قسمتی ثبت نشده"}</div>`;
+ }else if(k=="ep"){
+  const s=S(a),e=s&&s.eps.find(x=>x.n==b);if(!e)return $("#app").innerHTML="<p>قسمت پیدا نشد.</p>";
+  o=`<h2>${esc(s.fa)} — قسمت ${e.n}</h2><div class="player" id="pl"><div class="ph">۱) نسخه را انتخاب کنید ۲) پخش آنلاین یا دانلود را بزنید</div></div><div class="tabs"><button data-m="sub" class="on">🎬 زیرنویس فارسی چسبیده</button><button data-m="orig">🇹🇷 زبان اصلی ترکی</button></div><div class="tabs"><button class="on" id="bp">▶ پخش آنلاین</button><button id="bd">⬇ دانلود</button></div>
+  <div class="box"><b>${esc(e.title)}</b><p style="color:var(--mu);margin:4px 0">سریال: <a href="#series-${s.id}" style="color:var(--red)">${esc(s.fa)}</a> · ${esc(s.tr)} · ${esc(s.genre)} · ${esc(s.year)}</p></div>
+  <div class="eps">${s.eps.map(x=>`<a href="#ep-${s.id}-${x.n}" class="${x.n==e.n?"on":""}">قسمت ${x.n}</a>`).join("")}</div>`;
+ }else if(k=="login"){
+  o=`<div class="box auth"><h2 style="margin-top:0">ورود / عضویت</h2><input id="un" placeholder="نام کاربری"><input id="pw" type="password" placeholder="رمز عبور"><p style="display:flex;gap:8px"><button class="btn" id="li">ورود</button><button class="btn g" id="su">عضویت</button></p><small style="color:var(--mu)">نخستین حساب ثبت‌شده، مدیر سایت می‌شود.</small></div>`;
+ }else if(k=="profile"){
+  if(!me)return location.hash="#login";
+  o=`<div class="box"><h2 style="margin-top:0">پروفایل کاربری</h2><p>نام کاربری: <b>${esc(me.u)}</b> · نقش: ${me.admin?"مدیر":"کاربر"}</p><button class="btn g" id="lo">خروج</button></div>`;
+ }else if(k=="admin"){
+  if(!me||!me.admin)return location.hash="#login";
+  o=`<h2>پنل مدیریت</h2><div class="box"><b>افزودن سریال</b><div class="f"><input id="n1" placeholder="نام فارسی"><input id="n2" placeholder="نام ترکی"><input id="n3" placeholder="ژانر (با ویرگول)"><input id="n4" type="number" placeholder="سال"><select id="n5"><option value="on">در حال پخش</option><option value="end">پایان‌یافته</option></select><select id="n6">${DAYS.map((d,i)=>`<option value="${i}">${d}</option>`).join("")}</select></div><textarea id="n7" rows="2" placeholder="توضیحات"></textarea><p>پوستر: <input type="file" id="n8" accept="image/*"></p><button class="btn" id="as1">افزودن سریال</button></div>
+  <div class="box"><b>افزودن قسمت</b><div class="f"><select id="e1">${D.map(s=>`<option value="${s.id}">${esc(s.fa)}</option>`).join("")}</select><input id="e2" type="number" placeholder="شماره قسمت"><input id="e3" placeholder="عنوان"><input id="e4" dir="ltr" placeholder="لینک ویدئو زبان اصلی"><input id="e5" dir="ltr" placeholder="لینک ویدئو زیرنویس چسبیده"></div><button class="btn" id="ae">افزودن قسمت</button></div>
+  <div class="box" style="overflow:auto"><table><tr><th>سریال</th><th>قسمت‌ها</th><th></th></tr>${D.map(s=>`<tr><td>${esc(s.fa)}</td><td>${s.eps.length}</td><td><button class="btn g" data-del="${s.id}">حذف</button></td></tr>`).join("")}</table></div>`;
+ }else o="<p>صفحه پیدا نشد.</p>";
+ $("#app").innerHTML=o;scrollTo(0,0);bind(k,a,b);
+}
+function bind(k,a,b){
+ if(k=="archive"){const f=()=>{const q=$("#aq").value.trim().toLowerCase(),g=$("#ag").value,st=$("#as").value;Q=$("#aq").value;$("#ar").innerHTML=grid(D.filter(s=>(!q||(s.fa+s.tr).toLowerCase().includes(q))&&(!g||s.genre.includes(g))&&(!st||s.status==st)))};["aq","ag","as"].forEach(i=>$("#"+i).oninput=f);f()}
+ if(k=="ep")epBind(a,b);
+ if(k=="epold"){const e=S(a).eps.find(x=>x.n==b);let t=0;const play=m=>{const u=e[m];document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x.dataset.m==m));$("#pl").innerHTML=u?`<video controls playsinline preload="metadata" src="${esc(u)}"></video>`:`<div class="ph">لینک ویدئو این نسخه هنوز از پنل مدیریت ثبت نشده است.</div>`;const v=$("#pl video");if(v&&t)v.addEventListener("loadedmetadata",()=>v.currentTime=t)};document.querySelectorAll(".tabs button").forEach(x=>x.onclick=()=>{const v=$("#pl video");t=v?v.currentTime:0;play(x.dataset.m)});play("sub")}
+ if(k=="login"){const go=async reg=>{const u=$("#un").value.trim(),p=$("#pw").value;if(!u||!p)return alert("نام کاربری و رمز را وارد کنید");const r=await api(reg?"register":"login","POST",{u,p}),j=await r.json();if(!r.ok)return alert(j.error||"خطا");me={u:j.u,admin:!!j.admin};location.hash="#profile";view()};$("#li").onclick=()=>go(0);$("#su").onclick=()=>go(1)}
+ if(k=="profile"&&$("#lo"))$("#lo").onclick=async()=>{await api("logout","POST");me=null;location.hash="#home";view()};
+ if(k=="admin"){
+  $("#as1").onclick=async()=>{const fa=$("#n1").value.trim();if(!fa)return alert("نام فارسی لازم است");let p="";const f=$("#n8").files[0];if(f)p=await new Promise(r=>{const i=new Image,u=URL.createObjectURL(f);i.onload=()=>{const c=document.createElement("canvas");c.width=300;c.height=450;c.getContext("2d").drawImage(i,0,0,300,450);r(c.toDataURL("image/jpeg",.8))};i.src=u});D.push({id:Date.now(),fa,tr:$("#n2").value,genre:$("#n3").value||"درام",year:$("#n4").value||2026,status:$("#n5").value,day:+$("#n6").value,c1:"#e50914",c2:"#000",poster:p,desc:$("#n7").value,eps:[]});await save(D[D.length-1]);view()};
+  $("#ae").onclick=async()=>{const s=S($("#e1").value),n=+$("#e2").value;if(!s||!n)return alert("سریال و شماره قسمت لازم است");s.eps=s.eps.filter(x=>x.n!=n);s.eps.push({n,title:$("#e3").value||"قسمت "+n,orig:$("#e4").value.trim(),sub:$("#e5").value.trim()});s.eps.sort((x,y)=>x.n-y.n);await save(s);view()};
+  document.querySelectorAll("[data-del]").forEach(x=>x.onclick=async()=>{if(confirm("این سریال حذف شود؟")){await rm(x.dataset.del);view()}});
+ }
+}
+const q=$("#q"),dd=$("#dd");
+q.oninput=()=>{const v=q.value.trim().toLowerCase();const r=v?D.filter(s=>(s.fa+s.tr).toLowerCase().includes(v)).slice(0,6):[];dd.innerHTML=r.map(s=>`<a href="#series-${s.id}">${esc(s.fa)} <small style="color:var(--mu)">${esc(s.tr)}</small></a>`).join("")||(v?'<a>نتیجه‌ای نیست</a>':"");dd.style.display=v?"block":"none"};
+q.onkeydown=e=>{if(e.key=="Enter"){Q=q.value;dd.style.display="none";location.hash!="#archive"?location.hash="#archive":view()}};
+dd.onclick=()=>{dd.style.display="none";q.value=""};
+addEventListener("hashchange",view);view();
+</script>
+</body>
+</html>
