@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TURKSUB | مرجع سریال‌های ترکی</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='13' fill='%23e50914'/%3E%3Cpath d='M19 14v20l16-10z' fill='%23fff'/%3E%3C/svg%3E"><title>TURKSUB | مرجع سریال‌های ترکی</title>
 <meta name="claude:search" content="TURKSUB یک پلتفرم فارسی برای تماشای سریال‌های ترکی است. کاربر می‌تواند سریال‌ها را جست‌وجو کند، جدول پخش هفتگی ببیند و هر قسمت را به زبان اصلی یا با زیرنویس فارسی چسبیده ببیند. طراحی مشکی و قرمز سینمایی، شبیه سایت‌های دانلود سریال ترکی.">
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0a0a0a;--card:#161616;--line:#262626;--red:#e50914;--red2:#b20710;--tx:#f2f2f2;--mu:#9a9a9a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -89,15 +89,49 @@ h2{font-size:21px;font-weight:900}
 footer a{color:var(--red)}
 #bn{display:none}
 @media(max-width:700px){#nav{display:none}#bn{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:9;background:#0c0c0cf5;border-top:2px solid var(--red);padding:6px 0 calc(6px + env(safe-area-inset-bottom,0px))}#bn a{flex:1;text-align:center;font-size:11px;color:#aaa;padding:0}#bn a i{display:block;font-style:normal;font-size:20px}#bn a.on{color:var(--red);background:none}body{padding-bottom:70px}}
+</style><style>
+:root{--gl:rgba(255,255,255,.07);--gb:rgba(255,255,255,.14)}
+body::before,body::after{content:"";position:fixed;border-radius:50%;filter:blur(130px);z-index:-1;pointer-events:none}
+body::before{width:520px;height:520px;background:#e50914;opacity:.3;top:-140px;right:-140px;animation:fl 14s ease-in-out infinite alternate}
+body::after{width:460px;height:460px;background:#7a0610;opacity:.35;bottom:-160px;left:-120px;animation:fl 18s ease-in-out infinite alternate-reverse}
+#app{animation:fade .45s ease}
+h1,h2,h3.st{font-family:Lalezar,Vazirmatn,sans-serif;font-weight:400;letter-spacing:.3px}h2{font-size:26px;border:0;padding-inline-start:0;position:relative}
+h2::before{content:"";display:inline-block;width:6px;height:24px;border-radius:4px;background:linear-gradient(#ff4b57,#7a0610);margin-inline-end:10px;box-shadow:0 0 14px #e50914}
+.lg{width:36px;height:36px;flex:none;filter:drop-shadow(0 0 10px #e50914aa);animation:pl 3s ease-in-out infinite}
+.logo{font-family:Lalezar,sans-serif;font-weight:400;font-size:28px;letter-spacing:2px;gap:8px}
+.logo b{background:linear-gradient(90deg,#ff4b57,#e50914,#ffb3b8,#e50914,#ff4b57);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 5s linear infinite}
+header,#bn,.card,.box,.er,.day,.info div,.stats div,.prof,.vc,.player,.tabs button,.ds,.sh,.dm{background:var(--gl);backdrop-filter:blur(18px) saturate(170%);-webkit-backdrop-filter:blur(18px) saturate(170%);border:1px solid var(--gb);box-shadow:inset 0 1px 0 #ffffff26,0 10px 34px #0007}
+header{background:rgba(10,10,10,.5);border-bottom:1px solid var(--gb);box-shadow:0 1px 0 #e5091466,0 8px 30px #0008}
+.sh{background:rgba(20,20,20,.7)}.hero,.ban{border:1px solid var(--gb);box-shadow:inset 0 1px 0 #ffffff26,0 20px 60px #0009}
+input,select,textarea{background:rgba(255,255,255,.07);border:1px solid var(--gb);backdrop-filter:blur(10px)}
+.card,.er,.day,.info div,.stats div,.box{animation:rise .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*55ms)}
+.po{font-family:Lalezar,Vazirmatn;font-weight:400;font-size:24px;text-shadow:0 2px 12px #000}.po::before{content:"";position:absolute;inset:0;background:linear-gradient(155deg,#ffffff38,transparent 42%)}
+.card .t{background:linear-gradient(#0000,#0008)}.card:hover{border-color:#ff4b5788}
+.btn{position:relative;overflow:hidden;background:linear-gradient(135deg,#ff2b38,#a30610);border:1px solid #ff6b75aa;box-shadow:0 8px 24px #e5091466,inset 0 1px 0 #ffffff40;transition:.25s}
+.btn::after{content:"";position:absolute;top:0;left:-120%;width:55%;height:100%;background:linear-gradient(100deg,transparent,#ffffff70,transparent);transform:skewX(-20deg);transition:.7s}.btn:hover::after{left:150%}.btn:hover{transform:translateY(-2px);background:linear-gradient(135deg,#ff2b38,#a30610)}
+.btn.g,.tabs button{background:var(--gl);border:1px solid var(--gb);box-shadow:inset 0 1px 0 #ffffff26}.btn.g:hover{background:rgba(255,255,255,.14)}
+.tabs button{transition:.25s}.tabs button.on{background:linear-gradient(135deg,#ff2b38,#a30610);border-color:#ff6b75aa;box-shadow:0 8px 24px #e5091466}
+.hero{background:radial-gradient(circle at 15% 20%,var(--c1,#7a0610),transparent 65%),linear-gradient(135deg,#1b0003,#000,#2a0409);background-size:200% 200%;animation:gm 12s ease infinite}
+.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.2;text-shadow:0 4px 30px #e5091488}.hero .po{animation:fy 5s ease-in-out infinite}
+.en{font-family:Lalezar;font-weight:400;box-shadow:0 6px 18px #e5091466}.er:hover{transform:translateX(-4px)}.er{transition:.25s}
+.tag{background:var(--gl);border:1px solid var(--gb);backdrop-filter:blur(8px)}
+.av{animation:pl 3s ease-in-out infinite;font-family:Lalezar;font-weight:400}.stats b{font-family:Lalezar;font-weight:400;font-size:32px}
+footer{background:linear-gradient(#0000,#e5091415);border-top:1px solid var(--gb)}footer .logo{font-size:24px}
+#bn{background:rgba(12,12,12,.55);border-top:1px solid var(--gb);border-radius:22px 22px 0 0;box-shadow:0 -8px 30px #000a,inset 0 1px 0 #ffffff26}
+#bn a{transition:.25s}#bn a i{display:flex;justify-content:center;margin-bottom:2px}#bn a.on{color:#ff4b57;filter:drop-shadow(0 0 8px #e50914)}
+@media(max-width:700px){body{padding-bottom:100px}h2{font-size:22px}}
+@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.96)}}@keyframes fade{from{opacity:0}}@keyframes sh{to{background-position:-300% 0}}
+@keyframes fy{50%{transform:translateY(-10px)}}@keyframes fl{to{transform:translate(-90px,130px) scale(1.25)}}@keyframes gm{50%{background-position:100% 50%}}@keyframes pl{50%{filter:drop-shadow(0 0 20px #ff3b47)}}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 </style></head>
 <body>
 <header><div class="bar">
-<a class="logo" href="#home"><i>▶</i>TURK<b>SUB</b></a>
+<a class="logo" href="#home"><svg class="lg" viewBox="0 0 48 48"><defs><linearGradient id="lA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a66"/><stop offset=".55" stop-color="#e50914"/><stop offset="1" stop-color="#6d040b"/></linearGradient><linearGradient id="lB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="14" fill="url(#lA)"/><rect x="2" y="2" width="44" height="24" rx="14" fill="url(#lB)"/><rect x="2.5" y="2.5" width="43" height="43" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".35"/><path d="M18.5 14.5v19L35 24z" fill="#fff"/><g fill="#fff" fill-opacity=".55"><rect x="6" y="9" width="3" height="4" rx="1"/><rect x="6" y="22" width="3" height="4" rx="1"/><rect x="6" y="35" width="3" height="4" rx="1"/></g></svg>TURK<b>SUB</b></a>
 <nav id="nav"></nav>
 <div class="sw"><input id="q" placeholder="جست‌وجوی سریال…" autocomplete="off"><div id="dd"></div></div>
 </div></header>
 <main id="app"></main>
-<nav id="bn"></nav><footer><div class="logo" style="justify-content:center;margin-bottom:6px"><i>▶</i>TURK<b>SUB</b></div><p><a href="#home">خانه</a> · <a href="#archive">آرشیو</a> · <a href="#schedule">جدول پخش</a></p>TURKSUB — مرجع سریال‌های ترکی با زیرنویس فارسی</footer>
+<nav id="bn"></nav><footer><div class="logo" style="justify-content:center;margin-bottom:6px"><svg class="lg" viewBox="0 0 48 48"><defs><linearGradient id="lA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a66"/><stop offset=".55" stop-color="#e50914"/><stop offset="1" stop-color="#6d040b"/></linearGradient><linearGradient id="lB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="14" fill="url(#lA)"/><rect x="2" y="2" width="44" height="24" rx="14" fill="url(#lB)"/><rect x="2.5" y="2.5" width="43" height="43" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".35"/><path d="M18.5 14.5v19L35 24z" fill="#fff"/><g fill="#fff" fill-opacity=".55"><rect x="6" y="9" width="3" height="4" rx="1"/><rect x="6" y="22" width="3" height="4" rx="1"/><rect x="6" y="35" width="3" height="4" rx="1"/></g></svg>TURK<b>SUB</b></div><p><a href="#home">خانه</a> · <a href="#archive">آرشیو</a> · <a href="#schedule">جدول پخش</a></p>TURKSUB — مرجع سریال‌های ترکی با زیرنویس فارسی</footer>
 <script>
 const DAYS=["شنبه","یکشنبه","دوشنبه","سه‌شنبه","چهارشنبه","پنجشنبه","جمعه"];
 const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
@@ -110,6 +144,7 @@ const save=async s=>{const r=await api("series/"+s.id,"PUT",s);if(!r.ok)alert("�
 const rm=async id=>{const r=await api("series/"+id,"DELETE");if(r.ok)D=D.filter(s=>s.id!=id);else alert("حذف نشد")};
 const okU=x=>/^(https:\/\/|\/_blob\/)/.test(x||"")?x:"";
 async function dl(url,name){try{const d=await claude.use("downloads");if(d&&url.startsWith("/_blob/")){const r=await fetch(url);return await d.save({filename:name,data:await r.blob()})}}catch(e){}window.open(url,"_blank","noopener")}
+const ic=p=>`<svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="${p}"/></svg>`;
 const favs=()=>me?ld("ts_f_"+me.u,[]):[];
 function rec(a,b,c){if(!me)return;const k="ts_h_"+me.u;const h=ld(k,[]).filter(x=>!(x.a==a&&x.b==b&&x.c==c));h.unshift({a,b,c});sv(k,h.slice(0,12))}
 function fvBind(s){const b=$("#fv");const sync=()=>b.textContent=favs().includes(s.id)?"❤ در علاقه‌مندی‌ها":"♡ افزودن به علاقه‌مندی‌ها";sync();b.onclick=()=>{if(!me){alert("برای ذخیره، ابتدا وارد شوید");return location.hash="#login"}let f=favs();f=f.includes(s.id)?f.filter(x=>x!=s.id):[...f,s.id];sv("ts_f_"+me.u,f);sync()}}
@@ -134,7 +169,7 @@ const poster=(s,badge)=>`<div class="po" style="background-image:${s.poster?`url
 const card=(s,b)=>`<a class="card" href="#series-${s.id}">${poster(s,b)}<div class="t"><b>${esc(s.fa)}</b><small>${esc(s.tr)}</small></div></a>`;
 const grid=l=>l.length?`<div class="grid">${l.map(s=>card(s,s.status=="on"?"در حال پخش":"پایان‌یافته")).join("")}</div>`:`<p style="color:var(--mu)">${DB&&!D.length?"هنوز سریالی ثبت نشده؛ مدیر از «مدیریت» اضافه کند.":"موردی یافت نشد."}</p>`;
 const latest=()=>D.flatMap(s=>s.eps.map(e=>({s,e}))).sort((a,b)=>(b.e.n+b.s.year/1e4)-(a.e.n+a.s.year/1e4)).slice(0,12);
-function nav(h){$("#nav").innerHTML=[["home","خانه"],["archive","آرشیو"],["schedule","جدول پخش"],...(me?[["profile","پروفایل"],...(me.admin?[["admin","مدیریت"]]:[])]:[["login","ورود / عضویت"]])].map(([k,t])=>`<a href="#${k}" class="${h==k?"on":""}">${t}</a>`).join("");$("#bn").innerHTML=[["home","🏠","خانه"],["archive","🎞","آرشیو"],["schedule","📅","پخش"],[me?"profile":"login","👤",me?"پروفایل":"ورود"]].map(([k,i,t])=>`<a href="#${k}" class="${h==k?"on":""}"><i>${i}</i>${t}</a>`).join("")}
+function nav(h){$("#nav").innerHTML=[["home","خانه"],["archive","آرشیو"],["schedule","جدول پخش"],...(me?[["profile","پروفایل"],...(me.admin?[["admin","مدیریت"]]:[])]:[["login","ورود / عضویت"]])].map(([k,t])=>`<a href="#${k}" class="${h==k?"on":""}">${t}</a>`).join("");$("#bn").innerHTML=[["home",ic("M3 11l9-8 9 8v10h-6v-6H9v6H3z"),"خانه"],["archive",ic("M4 4h16v16H4zM8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4"),"آرشیو"],["schedule",ic("M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"),"پخش"],[me?"profile":"login",ic("M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6"),me?"پروفایل":"ورود"]].map(([k,i,t])=>`<a href="#${k}" class="${h==k?"on":""}"><i>${i}</i>${t}</a>`).join("")}
 const $=s=>document.querySelector(s);
 function view(){
  const h=(location.hash||"#home").slice(1),[k,a,b,c,d]=h.split("-");nav(k);let o="";
@@ -158,7 +193,7 @@ function view(){
   <div class="box"><b>${esc(e.title)}</b><p style="color:var(--mu);margin:4px 0">سریال: <a href="#series-${s.id}" style="color:var(--red)">${esc(s.fa)}</a> · ${esc(s.tr)} · ${esc(s.genre)} · ${esc(s.year)}</p></div>
   <div class="eps">${s.eps.filter(x=>(x.s||1)==(e.s||1)).map(x=>`<a href="#ep-${s.id}-${x.s||1}-${x.n}-p" class="${x.n==e.n?"on":""}">قسمت ${x.n}</a>`).join("")}</div>`;
  }else if(k=="login"){
-  o=`<div class="box auth"><div class="logo" style="justify-content:center;font-size:30px;margin-bottom:8px"><i>▶</i>TURK<b>SUB</b></div><h2 style="margin-top:0;border:0;padding:0;justify-content:center">ورود / عضویت</h2><input id="un" placeholder="نام کاربری"><input id="pw" type="password" placeholder="رمز عبور"><p style="display:flex;gap:8px"><button class="btn" id="li">ورود</button><button class="btn g" id="su">عضویت</button></p><small style="color:var(--mu)">نخستین حساب ثبت‌شده، مدیر سایت می‌شود.</small></div>`;
+  o=`<div class="box auth"><div class="logo" style="justify-content:center;font-size:30px;margin-bottom:8px"><svg class="lg" viewBox="0 0 48 48"><defs><linearGradient id="lA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a66"/><stop offset=".55" stop-color="#e50914"/><stop offset="1" stop-color="#6d040b"/></linearGradient><linearGradient id="lB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x="2" y="2" width="44" height="44" rx="14" fill="url(#lA)"/><rect x="2" y="2" width="44" height="24" rx="14" fill="url(#lB)"/><rect x="2.5" y="2.5" width="43" height="43" rx="13.5" fill="none" stroke="#fff" stroke-opacity=".35"/><path d="M18.5 14.5v19L35 24z" fill="#fff"/><g fill="#fff" fill-opacity=".55"><rect x="6" y="9" width="3" height="4" rx="1"/><rect x="6" y="22" width="3" height="4" rx="1"/><rect x="6" y="35" width="3" height="4" rx="1"/></g></svg>TURK<b>SUB</b></div><h2 style="margin-top:0;border:0;padding:0;justify-content:center">ورود / عضویت</h2><input id="un" placeholder="نام کاربری"><input id="pw" type="password" placeholder="رمز عبور"><p style="display:flex;gap:8px"><button class="btn" id="li">ورود</button><button class="btn g" id="su">عضویت</button></p><small style="color:var(--mu)">نخستین حساب ثبت‌شده، مدیر سایت می‌شود.</small></div>`;
  }else if(k=="profile"){
   if(!me)return location.hash="#login";
   o=profileView();
@@ -168,7 +203,7 @@ function view(){
   <div class="box"><b>افزودن قسمت</b><div class="f"><select id="e1">${D.map(s=>`<option value="${s.id}">${esc(s.fa)}</option>`).join("")}</select><input id="e6" type="number" placeholder="شماره فصل (پیش‌فرض ۱)"><input id="e2" type="number" placeholder="شماره قسمت"><input id="e3" placeholder="عنوان"><input id="e4" dir="ltr" placeholder="لینک ویدئو زبان اصلی"><input id="e5" dir="ltr" placeholder="لینک ویدئو زیرنویس چسبیده"></div><button class="btn" id="ae">افزودن قسمت</button></div>
   <div class="box" style="overflow:auto"><table><tr><th>سریال</th><th>قسمت‌ها</th><th></th></tr>${D.map(s=>`<tr><td>${esc(s.fa)}</td><td>${s.eps.length}</td><td><button class="btn g" data-del="${s.id}">حذف</button></td></tr>`).join("")}</table></div>`;
  }else o="<p>صفحه پیدا نشد.</p>";
- $("#app").innerHTML=o;scrollTo(0,0);bind(k,a,b,c,d);
+ $("#app").innerHTML=o;scrollTo(0,0);bind(k,a,b,c,d);const ap=$("#app");ap.style.animation="none";void ap.offsetHeight;ap.style.animation="";document.querySelectorAll(".grid>*,.er,.day,.info div").forEach((el,i)=>el.style.setProperty("--i",i%14));
 }
 function bind(k,a,b,c,d){
  if(k=="archive"){const f=()=>{const q=$("#aq").value.trim().toLowerCase(),g=$("#ag").value,st=$("#as").value;Q=$("#aq").value;$("#ar").innerHTML=grid(D.filter(s=>(!q||(s.fa+s.tr).toLowerCase().includes(q))&&(!g||s.genre.includes(g))&&(!st||s.status==st)))};["aq","ag","as"].forEach(i=>$("#"+i).oninput=f);f()}
